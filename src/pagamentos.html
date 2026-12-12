@@ -1,33 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AURACINE - Finalize sua compra</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles/pagamentos.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./styles/pagamentos.css" />
 </head>
+
 <body>
 
   <!-- NAVBAR -->
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="" class="logo">
-        <img src="./assets/images/imagemPagamentos/Logo.svg" alt="logo da AuraCine" class="logo-img"/>
-        <span class="logo-text">AURA<strong>CINE</strong></span>
-      </a>
+  <header>
+    <a href="index.html" class="logo">
+      <img src="./assets/images/imagemFilmes/logo-auracine.png" alt="Logo AuraCine">
+      <h2>AURA<span>CINE</span></h2>
+    </a>
 
-      <nav class="nav-links">
-        <a href="">Filmes</a>
-        <a href="">Cinemas</a>
-        <a href="">Promoções</a>
-      </nav>
+    <nav aria-label="Menu principal">
+      <a href="index.html">Início</a>
+      <a href="filmes.html">Filmes</a>
+    </nav>
 
-      <div class="nav-actions">
-        <span class="nav-hint">Já tem uma conta?</span>
-        <button type="button" class="btn-outline-sm">Entrar</button>
+    <div class="acoes-usuario" aria-hidden="true">
+      <img src="./assets/images/imagemFilmes/logo_pesquisa.png" alt="Pesquisar" class="icone-pesquisa">
+      <div class="perfil">
+        <img src="./assets/images/imagemFilmes/logo_usuario.png" alt="Usuario" class="foto-usuario">
       </div>
     </div>
   </header>
@@ -35,30 +37,43 @@
   <!-- CONTEÚDO PRINCIPAL -->
   <main class="main-container">
 
-    <!-- CABEÇALHO DA PÁGINA -->
-    <section class="page-header">
-      <span class="eyebrow">SUA PRÓXIMA SESSÃO COMEÇA AQUI</span>
-      <h1>Finalize sua compra</h1>
-      <p>Cadastre-se e garanta seus ingressos para uma experiência inesquecível.</p>
+    <!-- ETAPAS -->
+    <section class="etapas">
+
+      <div class="etapa">
+          <span>1</span>
+          <p>Assentos</p>
+      </div>
+
+      <div class="etapa">
+          <span>2</span>
+          <p>Ingressos</p>
+      </div>
+
+      <div class="etapa ">
+          <span>3</span>
+          <a href="bomboniere.html" class="voltar-bomboniere">Bomboniere</a>
+      </div>
+
+      <div class="etapa etapa-ativa">
+          <span>4</span>
+          <p>Pagamento</p>
+      </div>
+
     </section>
 
-    <!-- STEPPER / PROGRESSO -->
-    <div class="stepper" aria-label="Etapas da compra">
-      <div class="step active">
-        <span class="step-circle">1</span>
-        <span class="step-label">Ingressos</span>
-      </div>
-      <div class="step-line"></div>
-      <div class="step">
-        <span class="step-circle">2</span>
-        <span class="step-label">Cadastro</span>
-      </div>
-      <div class="step-line"></div>
-      <div class="step">
-        <span class="step-circle">3</span>
-        <span class="step-label">Pagamento</span>
-      </div>
-    </div>
+    <!-- CABEÇALHO DA PÁGINA -->
+    <section class="page-header">
+
+      <!-- Botão Voltar Filmes-->
+      <a href="filmes.html" class="voltar-filme">
+        ← Voltar para filmes
+      </a>
+
+      <span class="eyebrow">SUA PRÓXIMA SESSÃO COMEÇA AQUI</span>
+      <h1>Finalize sua compra</h1>
+      <p>Garanta seus ingressos para uma experiência inesquecível.</p>
+    </section>
 
     <!-- GRID PRINCIPAL (2 COLUNAS) -->
     <div class="checkout-grid">
@@ -70,16 +85,17 @@
         <section class="card movie-card">
           <div class="movie-info-wrapper">
             <div class="movie-poster">
-              <img src="./assets/images/imagemPagamentos/Image_ Pôster do filme.svg" alt="Pôster do filme A Última Sessão" />
+              <img src="./assets/images/imagemFilmes/La La land 1 .jpeg"
+                alt="Pôster do filme A Última Sessão" />
             </div>
             <div class="movie-details">
               <span class="badge-red">EM CARTAZ</span>
-              <h2>A Última Sessão</h2>
-              <p class="movie-genre">Suspense • 2h 14min • 14 anos</p>
+              <h2>La La Land: Cantando Estações</h2>
+              <p class="movie-genre">Romance • 2h 08min</p>
               <div class="movie-meta">
                 <span>
                   <img src="./assets/images/imagemPagamentos/lucide_calendar.svg" alt="" class="icon-inline" />
-                  Amanhã • 21:30
+                  Hoje • 19:40
                 </span>
                 <span class="meta-dot">•</span>
                 <span>
@@ -89,119 +105,16 @@
               </div>
               <div class="movie-location">
                 <img src="./assets/images/imagemPagamentos/lucide_map-pin.svg" alt="" class="icon-inline" />
-                CineAura Shopping Jardim Sul
+                Shopping Iguatemi
               </div>
             </div>
           </div>
 
-          <button type="button" class="btn-outline-sm btn-change-session">
-            <img src="./assets/images/imagemPagamentos/lucide_pencil.svg" alt="" class="icon-inline icon-pencil" />
+          <a href="filmes.html" class="btn-outline-sm btn-change-session">
+            <img src="./assets/images/imagemPagamentos/lucide_pencil.svg" alt="Icone-pagamento" class="icon-inline icon-pencil">
             Alterar sessão
-          </button>
-        </section>
+          </a>
 
-        <!-- CARD 2: ESCOLHA SEUS INGRESSOS -->
-        <section class="card">
-          <div class="card-header">
-            <h3>Escolha seus ingressos</h3>
-            <p>Selecione a quantidade de cada tipo de ingresso.</p>
-          </div>
-
-          <div class="ticket-list">
-            <div class="ticket-item" data-price="42" data-name="Inteira">
-              <div class="ticket-desc">
-                <strong>Inteira</strong>
-                <span>Ingresso convencional</span>
-              </div>
-              <div class="ticket-controls">
-                <span class="ticket-price">R$ 42,00</span>
-                <div class="counter">
-                  <button type="button" class="counter-btn" data-action="decrease" aria-label="Diminuir Inteira">−</button>
-                  <span class="counter-val">1</span>
-                  <button type="button" class="counter-btn" data-action="increase" aria-label="Aumentar Inteira">+</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="ticket-item" data-price="21" data-name="Meia-entrada">
-              <div class="ticket-desc">
-                <strong>Meia-entrada</strong>
-                <span>Necessário documento na entrada</span>
-              </div>
-              <div class="ticket-controls">
-                <span class="ticket-price">R$ 21,00</span>
-                <div class="counter">
-                  <button type="button" class="counter-btn" data-action="decrease" aria-label="Diminuir Meia-entrada">−</button>
-                  <span class="counter-val">1</span>
-                  <button type="button" class="counter-btn" data-action="increase" aria-label="Aumentar Meia-entrada">+</button>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="alert-box">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#e11d48" stroke-width="2">
-              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
-            </svg>
-            <span>A meia-entrada exige apresentação de documento válido na entrada da sala.</span>
-          </div>
-        </section>
-
-        <!-- CARD 3: CRIE SUA CONTA -->
-        <section class="card">
-          <div class="card-header">
-            <h3>Crie sua conta</h3>
-            <p>Usaremos seus dados para enviar os ingressos e confirmar a compra.</p>
-          </div>
-
-          <form class="form-grid" autocomplete="off">
-            <div class="form-group">
-              <label for="nome">Nome completo</label>
-              <input id="nome" type="text" placeholder="Como aparece no documento" />
-            </div>
-
-            <div class="form-group">
-              <label for="cpf">CPF</label>
-              <input id="cpf" type="text" placeholder="000.000.000-00" />
-            </div>
-
-            <div class="form-group">
-              <label for="email">E-mail</label>
-              <input id="email" type="email" placeholder="seuemail@exemplo.com" />
-            </div>
-
-            <div class="form-group">
-              <label for="celular">Celular</label>
-              <input id="celular" type="tel" placeholder="(00) 00000-0000" />
-            </div>
-
-            <div class="form-group">
-              <label for="senha">Crie uma senha</label>
-              <div class="input-with-icon">
-                <input id="senha" type="password" placeholder="Mínimo 8 caracteres" />
-                <button type="button" class="input-icon-btn toggle-password" aria-label="Mostrar ou ocultar senha">
-                  <img src="./assets/images/imagemPagamentos/lucide_eye.svg" alt="" class="icon-input" />
-                </button>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="confirma-senha">Confirme sua senha</label>
-              <div class="input-with-icon">
-                <input id="confirma-senha" type="password" placeholder="Repita sua senha" />
-                <button type="button" class="input-icon-btn toggle-password" aria-label="Mostrar ou ocultar confirmação de senha">
-                  <img src="./assets/images/imagemPagamentos/lucide_eye.svg" alt="" class="icon-input" />
-                </button>
-              </div>
-            </div>
-
-            <div class="form-group full-width">
-              <label class="checkbox-label">
-                <input type="checkbox" />
-                <span>Quero receber novidades e ofertas exclusivas da AuraCine.</span>
-              </label>
-            </div>
-          </form>
         </section>
 
         <!-- CARD 4: FORMA DE PAGAMENTO -->
@@ -255,7 +168,8 @@
 
           <!-- Painel Pix (oculto até selecionar Pix) -->
           <div id="panel-pix" class="pix-payment-box" hidden>
-            <p>Ao clicar em <strong>Continuar para pagamento</strong>, será gerado um código QR Code e Pix Copia e Cola com confirmação instantânea.</p>
+            <p>Ao clicar em <strong>Continuar para pagamento</strong>, será gerado um código QR Code e Pix Copia e Cola
+              com confirmação instantânea.</p>
           </div>
         </section>
 
@@ -277,7 +191,7 @@
             </div>
             <div class="summary-row">
               <span>Taxa de serviço</span>
-              <span id="service-fee">R$ 6,30</span>
+              <span id="service-fee">R$ 6,00</span>
             </div>
           </div>
 
@@ -285,13 +199,14 @@
 
           <div class="summary-total">
             <span>Total</span>
-            <strong id="total-price" class="total-price">R$ 69,30</strong>
+            <strong id="total-price" class="total-price">R$ 69,00</strong>
           </div>
 
           <div class="summary-info-box">
             <div class="info-box-title">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e11d48" stroke-width="2">
-                <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/>
+                <path
+                  d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z" />
               </svg>
               <strong id="ticket-count-label">2 ingressos</strong>
             </div>
@@ -306,13 +221,15 @@
           <button type="button" class="btn-primary-full">
             Continuar para pagamento
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
             </svg>
           </button>
 
           <div class="security-badge">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
             </svg>
             <span>Compra segura e dados criptografados</span>
           </div>
@@ -420,4 +337,5 @@
     });
   </script>
 </body>
+
 </html>

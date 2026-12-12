@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Stheffany Emilly R Oliveira">
+  <meta name="description" content="Projeto de cinema com escolha de assentos.">
+
+  <title>Auracine · Cinema</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./styles/assentos.css">
+</head>
+
+<body>
+  <header>
+    <a href="index.html" class="logo">
+      <img src="./assets/images/imagemFilmes/logo-auracine.png" alt="Logo AuraCine">
+      <h2>AURA<span>CINE</span></h2>
+    </a>
+
+    <nav aria-label="Menu principal">
+      <a href="index.html">Início</a>
+      <a href="filmes.html">Filmes</a>
+    </nav>
+
+    <div class="acoes-usuario" aria-hidden="true">
+      <img src="./assets/images/imagemFilmes/logo_pesquisa.png" alt="Pesquisar" class="icone-pesquisa">
+      <div class="perfil">
+        <img src="./assets/images/imagemFilmes/logo_usuario.png" alt="Usuario" class="foto-usuario">
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio" class="pagina">
+    <section class="etapas" aria-label="Etapas da compra">
+      <div class="etapa etapa-ativa">
+        <span>1</span>
+        <p>Assentos</p>
+      </div>
+
+      <div class="etapa">
+        <span>2</span>
+        <p>Ingressos</p>
+      </div>
+
+      <div class="etapa">
+        <span>3</span>
+        <p>Bomboniere</p>
+      </div>
+
+      <div class="etapa">
+        <span>4</span>
+        <p>Pagamento</p>
+      </div>
+    </section>
+
+    <a href="filmes.html" class="voltar">← Voltar para filmes</a>
+
+    <div class="cabecalho-pagina">
+      <div>
+        <p class="eyebrow">SUA EXPERIÊNCIA COMEÇA AQUI</p>
+        <h1>Escolha seus assentos</h1>
+      </div>
+    </div>
+
+    <div class="conteudo">
+      <div class="coluna-esquerda">
+        <section id="assentos" class="card-sala">
+          <div class="sala-topo">
+            <div>
+              <h2>Sala 04 - Dolby Atmos</h2>
+              <p>Hoje, 19:40 - Shopping Iguatemi</p>
+            </div>
+            <div class="timer">◷ Tempo ilustrativo: <b>10:00</b></div>
+          </div>
+
+          <div class="tela">TELA</div>
+
+          <div class="mapa-assentos" aria-label="Mapa de assentos">
+            <div class="fileira">
+              <span class="letra">A</span>
+              <input class="assento" type="checkbox" aria-label="Assento A01">
+              <input class="assento" type="checkbox" aria-label="Assento A02">
+              <input class="assento" type="checkbox" aria-label="Assento A03 ocupado" disabled>
+              <input class="assento" type="checkbox" aria-label="Assento A04 ocupado" disabled>
+              <input class="assento" type="checkbox" aria-label="Assento A05">
+              <input class="assento" type="checkbox" aria-label="Assento A06">
+              <input class="assento" type="checkbox" aria-label="Assento A07">
+              <input class="assento" type="checkbox" aria-label="Assento A08">
+              <input class="assento" type="checkbox" aria-label="Assento A09">
+              <input class="assento" type="checkbox" aria-label="Assento A10">
+              <span class="letra">A</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">B</span>
+              <input class="assento" type="checkbox" aria-label="Assento B01">
+              <input class="assento" type="checkbox" aria-label="Assento B02">
+              <input class="assento" type="checkbox" aria-label="Assento B03">
+              <input class="assento" type="checkbox" aria-label="Assento B04">
+              <input class="assento" type="checkbox" aria-label="Assento B05">
+              <input class="assento" type="checkbox" aria-label="Assento B06 ocupado" disabled>
+              <input class="assento" type="checkbox" aria-label="Assento B07">
+              <input class="assento" type="checkbox" aria-label="Assento B08">
+              <input class="assento" type="checkbox" aria-label="Assento B09">
+              <input class="assento" type="checkbox" aria-label="Assento B10">
+              <span class="letra">B</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">C</span>
+              <input class="assento" type="checkbox" aria-label="Assento C01">
+              <input class="assento" type="checkbox" aria-label="Assento C02">
+              <input class="assento" type="checkbox" aria-label="Assento C03">
+              <input class="assento" type="checkbox" aria-label="Assento C04">
+              <input class="assento" type="checkbox" aria-label="Assento C05">
+              <input class="assento" type="checkbox" aria-label="Assento C06">
+              <input class="assento" type="checkbox" aria-label="Assento C07">
+              <input class="assento" type="checkbox" aria-label="Assento C08" checked>
+              <input class="assento" type="checkbox" aria-label="Assento C09" checked>
+              <input class="assento" type="checkbox" aria-label="Assento C10">
+              <span class="letra">C</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">D</span>
+              <input class="assento" type="checkbox" aria-label="Assento D01">
+              <input class="assento" type="checkbox" aria-label="Assento D02">
+              <input class="assento" type="checkbox" aria-label="Assento D03">
+              <input class="assento" type="checkbox" aria-label="Assento D04">
+              <input class="assento" type="checkbox" aria-label="Assento D05">
+              <input class="assento" type="checkbox" aria-label="Assento D06">
+              <input class="assento" type="checkbox" aria-label="Assento D07">
+              <input class="assento" type="checkbox" aria-label="Assento D08">
+              <input class="assento" type="checkbox" aria-label="Assento D09">
+              <input class="assento" type="checkbox" aria-label="Assento D10 ocupado" disabled>
+              <span class="letra">D</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">E</span>
+              <input class="assento" type="checkbox" aria-label="Assento E01">
+              <input class="assento" type="checkbox" aria-label="Assento E02 ocupado" disabled>
+              <input class="assento" type="checkbox" aria-label="Assento E03">
+              <input class="assento" type="checkbox" aria-label="Assento E04">
+              <input class="assento" type="checkbox" aria-label="Assento E05">
+              <input class="assento" type="checkbox" aria-label="Assento E06">
+              <input class="assento" type="checkbox" aria-label="Assento E07">
+              <input class="assento" type="checkbox" aria-label="Assento E08">
+              <input class="assento" type="checkbox" aria-label="Assento E09">
+              <input class="assento" type="checkbox" aria-label="Assento E10">
+              <span class="letra">E</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">F</span>
+              <input class="assento" type="checkbox" aria-label="Assento F01">
+              <input class="assento" type="checkbox" aria-label="Assento F02">
+              <input class="assento" type="checkbox" aria-label="Assento F03">
+              <input class="assento" type="checkbox" aria-label="Assento F04">
+              <input class="assento" type="checkbox" aria-label="Assento F05">
+              <input class="assento" type="checkbox" aria-label="Assento F06">
+              <input class="assento" type="checkbox" aria-label="Assento F07">
+              <input class="assento" type="checkbox" aria-label="Assento F08">
+              <input class="assento" type="checkbox" aria-label="Assento F09">
+              <input class="assento" type="checkbox" aria-label="Assento F10">
+              <span class="letra">F</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">G</span>
+              <input class="assento" type="checkbox" aria-label="Assento G01">
+              <input class="assento" type="checkbox" aria-label="Assento G02">
+              <input class="assento" type="checkbox" aria-label="Assento G03">
+              <input class="assento" type="checkbox" aria-label="Assento G04">
+              <input class="assento" type="checkbox" aria-label="Assento G05">
+              <input class="assento" type="checkbox" aria-label="Assento G06">
+              <input class="assento" type="checkbox" aria-label="Assento G07">
+              <input class="assento" type="checkbox" aria-label="Assento G08">
+              <input class="assento" type="checkbox" aria-label="Assento G09">
+              <input class="assento" type="checkbox" aria-label="Assento G10">
+              <span class="letra">G</span>
+            </div>
+
+            <div class="fileira">
+              <span class="letra">H</span>
+              <input class="assento premium" type="checkbox" aria-label="Assento H01 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H02 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H03 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H04 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H05 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H06 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H07 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H08 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H09 premium">
+              <input class="assento premium" type="checkbox" aria-label="Assento H10 premium">
+              <span class="letra">H</span>
+            </div>
+          </div>
+
+          <div class="legenda">
+            <span><i class="dot disponivel"></i> Disponível</span>
+            <span><i class="dot selecionado"></i> Selecionado</span>
+            <span><i class="dot ocupado"></i> Ocupado</span>
+            <span><i class="dot premium"></i> Premium</span>
+          </div>
+        </section>
+
+        <div class="rodape-pagina">
+          <p><span>ⓘ</span>Demonstração: os assentos não são reservados de verdade.</p>
+        </div>
+      </div>
+      <aside id="filme" class="resumo">
+        <div class="filme-topo">
+          <img src="./assets/images/imagemFilmes/La La land 1 .jpeg" alt="Pôster do filme La La Land" class="poster">
+          <div class="filme-info">
+            <p class="destaque">EM DESTAQUE</p>
+            <h2>La La Land: Cantando Estações</h2>
+            <p>Musical/Romance · 2h 08min</p>
+            <p class="nota">★ 9.7 <span>(12,4 mil avaliações)</span></p>
+          </div>
+        </div>
+
+        <div class="detalhes">
+          <div><span>Cinema</span><b>Shopping Iguatemi</b></div>
+          <div><span>Data e horário</span><b>Hoje · 19:40</b></div>
+          <div><span>Sala</span><b>04 · Dolby Atmos</b></div>
+        </div>
+
+        <div class="seus-assentos">
+          <b>Seus assentos</b>
+          <span>2 lugares</span>
+        </div>
+        <div class="chips">
+          <span class="chip">C08</span>
+          <span class="chip">C09</span>
+        </div>
+
+        <div class="valores">
+          <div class="linha"><span>Ingresso meia-entrada x 2</span><span>R$ 48,00</span></div>
+          <div class="linha"><span>Taxa de serviço</span><span>R$ 6,00</span></div>
+        </div>
+
+        <div class="total"><span>Total</span><strong>R$ 54,00</strong></div>
+        <a href="ingressos.html" class="continuar">Continuar para Ingresso →</a>
+        <p class="ajuda-resumo">Precisa de ajuda?</p>
+
+      </aside>
+    </div>
+
+  </main>
+
+</body>
+
+</html>

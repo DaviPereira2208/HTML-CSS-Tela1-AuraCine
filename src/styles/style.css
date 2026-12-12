@@ -1,0 +1,487 @@
+header {
+    width: 100%;
+    height: 80px;
+    background-color: #08090c;
+    padding: 0 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.link-logo,
+header a {
+    text-decoration: none !important;
+    
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header .logo img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+header .logo h2 {
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+header .logo h2 span {
+    color: #ed1233;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+header nav a {
+    color: #999999;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+header nav a:hover,
+header nav a.ativo {
+    color: #ffffff;
+}
+
+header .acoes-usuario {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+header .icone-pesquisa {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+header .perfil {
+    display: flex;
+    align-items: center;
+}
+
+header .foto-usuario {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.destaque {
+    height: 350px;
+
+    background-image:
+    linear-gradient(to top, #08090c, transparent 30%),
+    linear-gradient(to right, #08090c, transparent 85%),
+    url("../assets/images/imagemIndex/Imagem\ Duna\ 1.jpeg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 0;
+    box-sizing: border-box;
+}
+
+.conteudo-destaque {
+    width: 1137px;
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+}
+
+.conteudo-destaque small {
+    background-color: #ed1233;
+    color: white;
+
+    padding: 5px;
+}
+
+.conteudo-destaque h1 {
+    color: white;
+    font-size: 38px;
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.conteudo-destaque p {
+    color: #d1d1d1;
+    font-size: 15px;
+    margin: 12px 0;
+    max-width: 500px;
+    line-height: 1.5;
+}
+
+.conteudo-destaque button,
+.conteudo-destaque a {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.botao-principal {
+    background-color: #ed1233;
+    color: white;
+}
+
+.botão-secundario {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid white !important;
+}
+
+.etiqueta-estreia {
+    background-color: #e50914;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.info-filme {
+    color: #bbbbbb;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin: 12px 0;
+}
+
+.filmes {
+    background-color: #08090c;
+    padding: 40px;
+    color: white;
+}
+
+.filmes h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.lista-filmes {
+    display: flex;
+    gap: 20px;
+}
+
+.filme {
+    flex: 1;
+    min-width: 0;
+}
+
+.filme img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.filme h3 {
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.filme img {
+    transition: transform 0.3s;
+}
+
+.filme img:hover {
+    transform: scale(1.05);
+}
+
+.filme h3 {
+    transition: color 0.3s;
+}
+
+.filme h3:hover {
+    color: #e50914;
+}
+
+.categorias {
+    background-color: #08090c;
+    padding: 40px;
+    color: white;
+}
+
+.categoria h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.lista-categorias {
+    display: flex;
+    gap: 20px;
+}
+
+.categoria {
+    flex: 1;
+    background-color: #1c1d24;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.categoria {
+    transition: blackgrond-color 0.3s, tranform 0.3s;
+}
+
+.categoria:hover {
+    background-color: #e50914;
+    transform: translate(-5px);
+}
+
+.em-cartaz {
+    background-color: #08090c;
+    color: white;
+    padding: 30px 0 40px    ;
+}
+
+.em-cartaz h2 {
+    max-width: calc(100% - 40px);
+    width: 1137;
+    margin: 0 auto 20px;
+}
+
+.cartaz {
+    flex: 0 0 267px;
+}
+
+.cartaz img {
+    width: 267px;
+    height: 352px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+body {
+    margin: 0;
+    background-color: #08090c;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.conteudo-cartaz {
+    width: 1137px;
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+}
+
+.conteudo-cartaz h2 {
+    margin: 0 0 20px;
+}
+
+.lista-cartaz {
+    display: flex;
+    gap: 23px;
+    width: 100%;
+}
+
+.acoes-usuario {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.icone-pesquisa {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.foto-usuario {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.seta {
+    color: white;
+    font-size: 16px;
+    position: relative;
+    top: 2px;
+    margin-right: 5px;
+}
+
+.botao-sessoes {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 12px;
+    width: fit-content !important;
+    max-width: fit-content !important;
+    background-color: #08090c;
+    border: 1px solid #a5a5a5;
+    border-radius: 6px;
+    color: white;
+    padding: 12px 20px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao-sessoes span {
+    font-size: 18px;
+}
+
+.experiencia {
+    background-color: #08090c;
+    padding: 60px 0 70px;
+}
+
+.conteudo-experiencia {
+    width: 1137px;    
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+}
+
+.conteudo-experiencia h3 {
+    color: #ed1233;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 18px;
+}
+
+.conteudo-experiencia h2 {
+    color: white;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 15px;
+}
+
+.conteudo-experiencia p {
+    color: #999999;
+    font-size: 18px;
+    margin: 0 0 25px;
+}
+
+.botao-cinema {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    background-color: #ed1233;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao-cinema span {
+    font-size: 18px;
+}
+
+.rodape {
+    background-color: #050609;
+    padding: 50px 0;
+    border-top: 1px solid #202127;
+}
+
+.conteudo-rodape {
+    width: 1137px;
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.logo-rodape {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-rodape img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.logo-rodape h2 {
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.logo-rodape span {
+    color: #ed1233;
+}
+
+.marca-rodape p {
+    color: #999999;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.colunas-rodape {
+    display: flex;
+    gap: 65px;
+}
+
+.coluna-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.coluna-rodape h3 {
+    color: white;
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.coluna-rodape a {
+    color: #999999;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.coluna-rodape a:hover {
+    color: white;
+}
+
+.redes-sociais {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.redes-sociais img {
+    width: 23px;
+    height: 23px;
+    object-fit: contain;
+}

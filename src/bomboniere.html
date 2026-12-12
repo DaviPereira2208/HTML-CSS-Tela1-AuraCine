@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Stacy Sosa">
+    <meta name="description" content="Cinema, desenvolvido no curso de Projetos do SENAI">
+    <title>Auracine</title>
+
+    <link rel="stylesheet" href="./styles/bomboniere.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="link-logo">
+            <div class="logo">
+                <img src="./assets/images/imagemFilmes/logo-auracine.png" alt="Logo AuraCine" />
+                <h2>
+                    AURA<span>CINE</span>
+                </h2>
+            </div>
+        </a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="filmes.html" class="ativo">Filmes</a>
+        </nav>
+
+        <div class="acoes-usuario">
+            <img src="./assets/images/imagemFilmes/logo_pesquisa.png" alt="Pesquisar" class="icone-pesquisa" />
+
+            <div class="perfil">
+                <img src="./assets/images/imagemFilmes/logo_usuario.png" alt="Usuario" class="foto-usuario" />
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="etapas">
+
+            <div class="etapa">
+                <span>1</span>
+                <p>Assentos</p>
+            </div>
+
+            <div class="etapa">
+                <span>2</span>
+                <p>Ingressos</p>
+            </div>
+
+            <div class="etapa etapa-ativa">
+                <span>3</span>
+                <p>Bomboniere</p>
+            </div>
+
+            <div class="etapa">
+                <span>4</span>
+                <p>Pagamento</p>
+            </div>
+
+        </section>
+
+        <div class="cabecalho-bomboniere">
+
+            <a href="filmes.html" class="voltar-filme">
+                ← Voltar para filmes
+            </a>
+
+            <div class="titulo-produtos">
+                <span>SUA SESSÃO, DO SEU JEITO</span>
+                <h1>Complete sua experiência</h1>
+                <p>Escolha uma pipoca ou bebida para acompanhar o filme.</p>
+            </div>
+
+            <nav class="categorias">
+                <a href="" class="categoria-ativa">Mais vendidos</a>
+                <a href="">Pipocas e combos</a>
+                <a href="">Bebidas</a>
+            </nav>
+
+        </div>
+
+        <div class="conteudo">
+
+            <section class="produtos">
+
+                <div class="lista-produtos">
+
+                    <div class="produto">
+
+                        <img src="./assets/images/imagemBomboniere/pipoca-média.png" alt="Pipoca média">
+
+                        <div class="produto-info">
+                            <h3>Pipoca média 150g</h3>
+                            <p>1 pipoca média - salgada</p>
+                            <h4>R$ 25,00</h4>
+                        </div>
+
+                        <div class="quantidade">
+                            <button type="button">-</button>
+                            <span>0</span>
+                            <button class="adicionar" type="button">+</button>
+                        </div>
+
+                    </div>
+
+                    <div class="produto">
+
+                        <img src="./assets/images/imagemBomboniere/pipoca-grande.png" alt="Pipoca grande">
+
+                        <div class="produto-info">
+                            <h3>Pipoca Grande 375g</h3>
+                            <p>1 pipoca Grande</p>
+                            <h4>R$ 36,00</h4>
+                        </div>
+
+                        <div class="quantidade">
+                            <button type="button">-</button>
+                            <span>0</span>
+                            <button class="adicionar" type="button">+</button>
+                        </div>
+
+                    </div>
+
+                    <div class="produto">
+
+                        <img src="./assets/images/imagemBomboniere/combo-2pipocas.png" alt="Combo de pipoca média e refrigerante">
+
+                        <div class="produto-info">
+                            <h3>2 pipocas médias + 2 refri lata</h3>
+                            <p>2 pipocas médias + 2 refrigerantes lata</p>
+                            <h4>R$ 65,00</h4>
+                        </div>
+
+                        <div class="quantidade">
+                            <button type="button">-</button>
+                            <span>1</span>
+                            <button class="adicionar" type="button">+</button>
+                        </div>
+
+                    </div>
+
+                    <div class="produto">
+
+                        <img src="./assets/images/imagemBomboniere/combo-mega.png" alt="Combo mega pet">
+
+                        <div class="produto-info">
+                            <h3>Combo mega - pet</h3>
+                            <p>1 mega + 2 refri 500/600ml</p>
+                            <h4>R$ 58,00</h4>
+                        </div>
+
+                        <div class="quantidade">
+                            <button type="button">-</button>
+                            <span>0</span>
+                            <button class="adicionar" type="button">+</button>
+                        </div>
+
+                    </div>
+
+                    <div class="produto">
+
+                        <img src="./assets/images/imagemBomboniere/suco.png" alt="Suco Del Valle">
+
+                        <div class="produto-info">
+                            <h3>Suco Del Valle sabores 290ml</h3>
+                            <p>Suco Del Valle - sabores variados</p>
+                            <h4>R$ 7,50</h4>
+                        </div>
+
+                        <div class="quantidade">
+                            <button type="button">-</button>
+                            <span>1</span>
+                            <button class="adicionar" type="button">+</button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <aside class="resumo">
+
+                <h2>Resumo do pedido</h2>
+
+                <div class="filme">
+                    <img src="./assets/images/imagemFilmes/La La land 1 .jpeg" alt="Capa do filme La La Land: Cantando Estações">
+
+                    <div>
+                        <h3>La La Land: Cantando Estações</h3>
+                        <p>Shopping Iguatemi</p>
+                        <p>Terça, 15/12 - 19:40</p>
+                    </div>
+
+                </div>
+
+                <div class="detalhes">
+                    <p>Sala 4 - Dolby Atmos</p>
+                    <p>Assentos 08, 09</p>
+                </div>
+
+                <h3>Ingressos</h3>
+
+                <div class="linha-resumo">
+                    <p>Ingresso meia-entrada × 2</p>
+                    <span>R$ 48,00</span>
+                </div>
+
+                <div class="linha-resumo">
+                    <p>Taxa de serviço</p>
+                    <span>R$ 6,00</span>
+                </div>
+
+                <div class="linha-resumo">
+                    <p>Itens</p>
+                    <span>2</span>
+                </div>
+
+                <div class="linha-resumo">
+                    <p>Total taxa</p>
+                    <span>R$ 0,00</span>
+                </div>
+
+                <div class="total">
+                    <h3>Total</h3>
+                    <h3>R$ 54,00</h3>
+                </div>
+
+                <a href="pagamentos.html" class="continuar">Continuar para pagamento →</a>
+                <p class="ajuda-resumo">Precisa de ajuda?</p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <a href="ingressos.html" class="voltar">Voltar</a>
+        <a href="pagamentos.html" class="pular">Pular</a>
+    </footer>
+
+</body>
+</html>
